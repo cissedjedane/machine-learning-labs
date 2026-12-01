@@ -1,0 +1,25 @@
+# Environnement virtuel
+venv/
+.venv/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Supports de cours (non publiés)
+*.pdf
+
+# Brouillons et copies de travail
+*.txt
+!requirements.txt
+lab2.ipynb
+lab2_corrige_v2.ipynb
+lab2_part2.ipynb
+entrai.ipynb
+vide.html
+
+# Système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
