@@ -9,7 +9,6 @@ Travaux pratiques de Machine Learning réalisés en Python (NumPy, pandas, sciki
 | `Lab0_Introduction.ipynb` | Prise en main de l'environnement |
 | `Lab1_Data_Understanding.ipynb` | Compréhension et exploration des données (EDA) |
 | `LAB1_suite_3.3_a_5.2.ipynb` | Suite du Lab 1 : nettoyage et préparation des données |
-| `tp1_mod_sim.ipynb` | TP de modélisation |
 | **`TP2_ML.ipynb`** | **Apprentissage supervisé : régression et classification** |
 
 ## TP2 – Apprentissage supervisé
